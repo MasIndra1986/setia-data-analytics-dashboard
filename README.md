@@ -43,3 +43,5 @@ Buka `public/index.html` langsung di browser, atau host folder `public/` ke GitH
 ## Batas demo
 
 Belum terhubung spreadsheet atau database pelanggan, belum autentikasi, belum filter interaktif, belum ekspor laporan. Versi pelanggan dapat memakai CSV, Google Sheets, PostgreSQL, atau API sesuai kebutuhan dan persetujuan data.
+---
+Built AI-assisted, then reviewed and tested by Indra Setiawan, Setia Digital, Banyuwangi, Indonesia. Portfolio sample with fictional data only, not client work. 6 of 6 tests passed.
