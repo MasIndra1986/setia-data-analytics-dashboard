@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setia Digital — Data Analytics Dashboard Sample</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#07111f;color:#eef4ff}main{max-width:1120px;margin:auto;padding:28px 18px 44px}h1{margin:0 0 8px;font-size:clamp(28px,5vw,46px)}h2{margin:0 0 16px}.sub{color:#b8c7dd;max-width:760px;line-height:1.55}.badge{display:inline-block;padding:6px 10px;border:1px solid #d4af37;border-radius:999px;color:#f4d47c;margin-bottom:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:24px 0}.card{background:#0d1c31;border:1px solid #203653;border-radius:18px;padding:18px}.kpi{font-size:32px;font-weight:800;color:#fff}.label{color:#9fb3cc;margin-top:4px}.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.row{display:grid;grid-template-columns:128px 1fr 72px;gap:10px;align-items:center;margin:12px 0;font-size:14px}.track{height:14px;background:#172a44;border-radius:99px;overflow:hidden}.bar{height:100%;background:linear-gradient(90deg,#d4af37,#35c4b5);border-radius:99px}.val{text-align:right;font-weight:700}.note{margin-top:22px;color:#b8c7dd;line-height:1.6}.gold{color:#f4d47c}
+</style></head><body><main>
+<div class="badge">Setia Digital · Portfolio Sample</div>
+<h1>Data Analytics Dashboard</h1>
+<p class="sub">Contoh dashboard penjualan untuk bisnis jasa digital: data dibersihkan, duplikat dan baris invalid dibuang, lalu pendapatan diagregasi per produk, kota, dan bulan.</p>
+<section class="grid" aria-label="KPI">
+<div class="card"><div class="kpi">US$2,224</div><div class="label">Revenue contoh bersih</div></div>
+<div class="card"><div class="kpi">19</div><div class="label">Order valid dari 23 baris</div></div>
+<div class="card"><div class="kpi">26</div><div class="label">Unit terjual</div></div>
+<div class="card"><div class="kpi">US$117.05</div><div class="label">Average order value</div></div>
+<div class="card"><div class="kpi">4</div><div class="label">Baris ditolak saat cleaning</div></div>
+</section>
+<section class="panels">
+<div class="card"><h2>Revenue per Produk</h2>
+<div class="row"><span>WhatsApp Automation</span><div class="track"><div class="bar" style="width:100%"></div></div><span class="val">$745</span></div>
+<div class="row"><span>GEO Audit</span><div class="track"><div class="bar" style="width:80%"></div></div><span class="val">$594</span></div>
+<div class="row"><span>AI Video Reel</span><div class="track"><div class="bar" style="width:66%"></div></div><span class="val">$490</span></div>
+<div class="row"><span>Data Cleaning</span><div class="track"><div class="bar" style="width:53%"></div></div><span class="val">$395</span></div></div>
+<div class="card"><h2>Revenue per Kota</h2>
+<div class="row"><span>Jakarta</span><div class="track"><div class="bar" style="width:100%"></div></div><span class="val">$999</span></div>
+<div class="row"><span>Bandung</span><div class="track"><div class="bar" style="width:52%"></div></div><span class="val">$524</span></div>
+<div class="row"><span>Surabaya</span><div class="track"><div class="bar" style="width:47%"></div></div><span class="val">$474</span></div>
+<div class="row"><span>Medan</span><div class="track"><div class="bar" style="width:23%"></div></div><span class="val">$227</span></div></div>
+<div class="card"><h2>Revenue per Bulan</h2>
+<div class="row"><span>Okt 2026</span><div class="track"><div class="bar" style="width:47%"></div></div><span class="val">$474</span></div>
+<div class="row"><span>Nov 2026</span><div class="track"><div class="bar" style="width:75%"></div></div><span class="val">$750</span></div>
+<div class="row"><span>Des 2026</span><div class="track"><div class="bar" style="width:100%"></div></div><span class="val">$1,000</span></div>
+<p class="note">Produk teratas: <strong class="gold">WhatsApp Automation</strong>. Kota teratas: <strong class="gold">Jakarta</strong>.</p></div>
+</section>
+<p class="note"><strong>Disclosure:</strong> Seluruh dataset, order, kota, produk, dan angka pada halaman ini fiktif untuk sample portofolio. Bukan data pelanggan, bukan pendapatan Setia Digital, dan tidak terhubung ke sistem pembayaran atau database live.</p>
+</main></body></html>

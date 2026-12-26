@@ -1,0 +1,1 @@
+{"description":"Fictional sales analytics dashboard portfolio sample by Setia Digital","engines":{"node":">=18"},"name":"setia-data-analytics-dashboard-sample","private":true,"scripts":{"demo":"node demo.js","test":"node --test"},"version":"0.1.0"}
